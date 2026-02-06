@@ -1,0 +1,98 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Bouton d'ajout de restaurant -->
+    <Button
+        android:id="@+id/add_restaurant_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ajouter Restaurant"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- Contenu principal -->
+    <RelativeLayout
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/add_restaurant_button"
+        android:layout_above="@+id/navbar">
+
+        <!-- RecyclerView pour afficher les restaurants -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="16dp" />
+    </RelativeLayout>
+
+    <!-- Barre de navigation en bas -->
+    <LinearLayout
+        android:id="@+id/navbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="#000000"
+        android:padding="10dp">
+
+        <!-- Boutons de navigation -->
+        <Button
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Home"
+            android:textColor="#FFFFFF"
+            android:background="?android:attr/selectableItemBackground" />
+
+
+
+
+        <Button
+            android:id="@+id/nav_commandes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Comm."
+            android:textColor="#FFFFFF"
+            android:background="?android:attr/selectableItemBackground" />
+
+        <Button
+            android:id="@+id/nav_reservations"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Réserv."
+            android:textColor="#FFFFFF"
+            android:background="?android:attr/selectableItemBackground" />
+
+        <Button
+            android:id="@+id/nav_signout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="SignOut"
+            android:textColor="#FFFFFF"
+            android:background="?android:attr/selectableItemBackground" />
+        <Button
+            android:id="@+id/navajrec"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Add Rec"
+            android:textColor="#FFFFFF"
+            android:background="?android:attr/selectableItemBackground" />
+        <Button
+            android:id="@+id/mesrecs"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="My Rec"
+            android:textColor="#FFFFFF"
+            android:background="?android:attr/selectableItemBackground" />
+    </LinearLayout>
+
+</RelativeLayout>

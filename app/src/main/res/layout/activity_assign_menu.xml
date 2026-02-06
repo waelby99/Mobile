@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Menu Name EditText -->
+    <EditText
+        android:id="@+id/edit_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Menu Name"
+        android:inputType="text"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Menu Description EditText -->
+    <EditText
+        android:id="@+id/edit_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Menu Description"
+        android:inputType="text"
+        android:layout_below="@id/edit_name"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Menu Price EditText -->
+    <EditText
+        android:id="@+id/edit_price"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Menu Price"
+        android:inputType="numberDecimal"
+        android:layout_below="@id/edit_description"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Save Button -->
+    <Button
+        android:id="@+id/button_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Menu"
+        android:layout_below="@id/edit_price"
+        android:layout_marginTop="16dp"/>
+
+</RelativeLayout>

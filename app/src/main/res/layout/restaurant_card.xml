@@ -1,0 +1,85 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:layout_gravity="center"
+    android:elevation="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Restaurant Name -->
+        <TextView
+            android:id="@+id/restaurant_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Restaurant Name"
+            android:textSize="18sp"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="8dp"
+            android:layout_marginLeft="16dp" />
+
+        <!-- Restaurant Location -->
+        <TextView
+            android:id="@+id/restaurant_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Location"
+            android:textSize="14sp"
+            android:layout_below="@id/restaurant_name"
+            android:layout_marginLeft="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Buttons for ROLE_RESTAURANT -->
+        <Button
+            android:id="@+id/button_assign_menu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/restaurant_location"
+            android:layout_marginTop="8dp"
+            android:text="Assign Menu"
+            android:visibility="gone" /> <!-- Initially hidden -->
+
+        <Button
+            android:id="@+id/button_modify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/button_assign_menu"
+            android:layout_alignTop="@id/button_assign_menu"
+            android:layout_marginLeft="8dp"
+            android:text="Modify"
+            android:visibility="gone" /> <!-- Initially hidden -->
+
+        <Button
+            android:id="@+id/button_delete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/button_modify"
+            android:layout_alignTop="@id/button_modify"
+            android:layout_marginLeft="8dp"
+            android:text="Delete"
+            android:visibility="gone" /> <!-- Initially hidden -->
+
+        <!-- Button for ROLE_CLIENT -->
+        <Button
+            android:id="@+id/button_reserve"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/button_assign_menu"
+            android:layout_marginTop="8dp"
+            android:text="Reserve"
+            android:visibility="gone" /> <!-- Initially hidden -->
+
+
+        <Button
+            android:id="@+id/button_view_menus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/button_reserve"
+            android:layout_marginTop="8dp"
+            android:text="View Menus"
+            android:visibility="gone" /> <!-- Initially hidden -->
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

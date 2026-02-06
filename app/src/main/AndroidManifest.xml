@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_DEVICE_CONFIG"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Servito"
+        tools:targetApi="31">
+        <activity android:name=".Client.AjouterReclamationActivity" />
+        <activity android:name=".Client.AfficherReclamationsActivity" />
+        <activity android:name=".Client.OrderListActivity" />
+        <activity android:name=".Restaurant.Restau.CommandesActivity"/>
+        <activity android:name=".Restaurant.Restau.ReservationsOnMyRestaurantsActivity"/>
+        <activity android:name=".Client.ReservationActivity" />
+        <activity android:name=".Client.MenuListActivity" />
+        <activity android:name=".Restaurant.Restau.EditMenuActivity" />
+        <activity android:name=".Restaurant.Restau.ViewMenusActivity" />
+        <activity android:name=".Restaurant.Restau.AssignMenuActivity" />
+        <activity android:name=".Restaurant.Restau.EditRestaurantActivity" />
+        <activity android:name=".Restaurant.Restau.AddRestaurantActivity" />
+        <activity android:name=".Restaurant.Stock.EditStockActivity" />
+        <activity android:name=".Restaurant.Stock.AddStockActivity" />
+        <activity android:name=".Restaurant.Stock.MesStocksActivity" />
+        <activity android:name=".Client.ChangePasswordActivity" />
+        <activity android:name=".Client.ClientActivity" />
+        <activity android:name=".Restaurant.RestaurantActivity"/>
+        <activity android:name=".Client.ProfileActivity" />
+        <activity android:name=".Client.EditProfileActivity" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Servito">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

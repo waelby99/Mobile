@@ -1,0 +1,51 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <!-- EditText for menu name -->
+    <EditText
+        android:id="@+id/edit_menu_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Menu Name"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="16dp"
+        android:inputType="text"
+        android:padding="16dp"/>
+
+    <!-- EditText for menu description -->
+    <EditText
+        android:id="@+id/edit_menu_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Menu Description"
+        android:layout_below="@id/edit_menu_name"
+        android:layout_marginTop="16dp"
+        android:inputType="text"
+        android:padding="16dp"/>
+
+    <!-- EditText for menu price -->
+    <EditText
+        android:id="@+id/edit_menu_price"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Menu Price"
+        android:layout_below="@id/edit_menu_description"
+        android:layout_marginTop="16dp"
+        android:inputType="numberDecimal"
+        android:padding="16dp"/>
+
+    <!-- Button to save the changes -->
+    <Button
+        android:id="@+id/button_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save"
+        android:layout_below="@id/edit_menu_price"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"
+        android:padding="16dp"/>
+
+
+</RelativeLayout>
